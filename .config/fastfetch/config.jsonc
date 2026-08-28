@@ -1,0 +1,136 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "arch",
+        "color": {
+            "1": "cyan",
+            "2": "blue"
+        },
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 2
+        }
+    },
+    "display": {
+        "separator": " 󰁔 ",
+        "color": {
+            "keys":  "blue",
+            "title": "cyan"
+        },
+        "bar": {
+            "char": {
+                "elapsed": "━",
+                "total":   "─"
+            },
+            "border": {
+                "left":  "[",
+                "right": "]"
+            }
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "color": {
+                "user": "cyan",
+                "at":   "white",
+                "host": "blue"
+            }
+        },
+        {
+            "type": "separator",
+            "string": "────────────────────────"
+        },
+        {
+            "type": "os",
+            "key": "󰣇  OS",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "kernel",
+            "key": "󰌢  Kernel",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "packages",
+            "key": "󰏗  Packages",
+            "keyColor": "blue"
+        },
+        {
+            "type": "shell",
+            "key": "󱆃  Shell",
+            "keyColor": "blue"
+        },
+        {
+            "type": "wm",
+            "key": "󱂬  WM",
+            "keyColor": "#cba6f7"
+        },
+        {
+            "type": "terminal",
+            "key": "󰆍  Terminal",
+            "keyColor": "#cba6f7"
+        },
+        {
+            "type": "terminalfont",
+            "key": "󰛖  Font",
+            "keyColor": "#cba6f7"
+        },
+        {
+            "type": "theme",
+            "key": "󰉼  Theme",
+            "keyColor": "green"
+        },
+        {
+            "type": "icons",
+            "key": "󰀻  Icons",
+            "keyColor": "green"
+        },
+        {
+            "type": "cursor",
+            "key": "󰳾  Cursor",
+            "keyColor": "green"
+        },
+        "break",
+        {
+            "type": "cpu",
+            "key": "󰻠  CPU",
+            "keyColor": "red"
+        },
+        {
+            "type": "gpu",
+            "key": "󰿵  GPU",
+            "keyColor": "red"
+        },
+        {
+            "type": "memory",
+            "key": "󰍛  Memory",
+            "keyColor": "yellow",
+            "format": "{1} / {2} ({3})"
+        },
+        {
+            "type": "disk",
+            "key": "󰋊  Disk",
+            "keyColor": "yellow",
+            "folders": "/",
+            "format": "{1} / {2} ({3})"
+        },
+        {
+            "type": "display",
+            "key": "󰍹  Display",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "uptime",
+            "key": "󰅐  Uptime",
+            "keyColor": "yellow"
+        },
+        "break",
+        {
+            "type": "colors",
+            "paddingLeft": 0,
+            "symbol": "circle"
+        }
+    ]
+}

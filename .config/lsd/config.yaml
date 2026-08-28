@@ -1,0 +1,18 @@
+# ── lsd config ────────────────────────────────────────────
+classic:          false
+blocks:           [permission, user, size, date, name]
+color:
+  when:           always
+icons:
+  when:           always
+  theme:          fancy
+  separator:      " "
+layout:           grid
+sorting:
+  column:         extension
+  dir-grouping:   first
+date:             "+%d %b %Y %H:%M"
+size:             short
+permission:       rwx
+symlink-arrow:    "➜"
+total-size:       false
